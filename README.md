@@ -81,3 +81,11 @@ When finished with judging, tear down cleanly (empty the stack's S3 buckets firs
 ```powershell
 aws cloudformation delete-stack --stack-name box-box-freeze --region ap-southeast-2
 ```
+
+---
+
+## Contributors
+
+- **S-Venky-06** — https://github.com/S-Venky-06
+- **Akhila500** — https://github.com/Akhila500
+- **Bhongir Hasini** — https://github.com/BhongirHasini
