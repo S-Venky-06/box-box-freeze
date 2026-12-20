@@ -1,0 +1,6 @@
+node_modules
+.local-leaderboard.json
+.local-profiles.json
+.env*
+*.log
+*.zip

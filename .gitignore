@@ -1,0 +1,10 @@
+node_modules/
+client/dist/
+client/.vite/
+server/.local-*.json
+.env
+.env.*
+*.log
+*.zip
+.DS_Store
+Thumbs.db

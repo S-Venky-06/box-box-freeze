@@ -1,0 +1,77 @@
+:root {
+  color-scheme: dark;
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 36px;
+  --space-2xl: 56px;
+  --space-3xl: 84px;
+
+  --text-xs: 0.78rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.2rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.9rem;
+  --text-display-s: clamp(2rem, 3.5vw, 3.2rem);
+  --text-display: clamp(2.4rem, 4.2vw, 3.8rem);
+  --text-section: clamp(1.65rem, 2.2vw, 2.25rem);
+  --text-title: clamp(1.15rem, 0.8vw + 0.85rem, 1.45rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-micro: 140ms;
+  --dur-short: 240ms;
+
+  --container: 1320px;
+  --gutter: 28px;
+  --gap-columns: 20px;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-modal: 400;
+  --z-toast: 500;
+
+  /* Winter Works Paddock Garage Palette (Asphalt, Gunmetal & Halogen Amber) */
+  --bg-garage: #111214;
+  --bg-garage-2: #15171a;
+  --bg-bay: #17191d;
+  --bg-bay-elevated: #1e2127;
+  --bg-slot: #0c0d0f;
+
+  --border-steel: rgba(255, 255, 255, 0.1);
+  --border-steel-strong: rgba(245, 158, 11, 0.52);
+
+  /* Legacy HUD compatibility tokens for in-race snowy mountain HUD */
+  --bg-alpine: #111214;
+  --bg-surface: #17191d;
+  --bg-surface-solid: #17191d;
+  --bg-surface-hover: #22252b;
+  --bg-hud: rgba(8, 15, 29, 0.9);
+  --border-frost: rgba(255, 255, 255, 0.12);
+  --border-frost-strong: rgba(245, 158, 11, 0.52);
+
+  --ink-primary: #eceae4;
+  --ink-secondary: #a19d94;
+  --ink-muted: #6f6c64;
+
+  --accent-amber: #f59e0b;
+  --accent-ice: #38bdf8;
+  --accent-ice-deep: #0284c7;
+  --accent-nitro: #f97316;
+  --accent-nitro-deep: #c2410c;
+  --accent-gold: #facc15;
+  --accent-ok: #22c55e;
+  --accent-danger: #ef4444;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 999px;
+
+  --font-display: "Barlow Condensed", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
